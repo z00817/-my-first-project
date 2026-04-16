@@ -1,0 +1,33 @@
+{
+  "name": "shopify-profit-calculator",
+  "version": "1.0.0",
+  "description": "Shopify订单利润计算器插件",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "shopify app dev",
+    "build": "shopify app build",
+    "deploy": "shopify app deploy",
+    "generate": "prisma generate",
+    "migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.14.0",
+    "@remix-run/node": "^2.8.0",
+    "@remix-run/react": "^2.8.0",
+    "@shopify/app": "^3.50.0",
+    "@shopify/cli": "^3.50.0",
+    "@shopify/polaris": "^12.18.0",
+    "@shopify/shopify-app-remix": "^2.8.0",
+    "@shopify/shopify-app-session-storage-prisma": "^4.0.0",
+    "isbot": "^4.0.0",
+    "prisma": "^5.14.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@shopify/app-bridge-types": "^0.0.12"
+  }
+}
